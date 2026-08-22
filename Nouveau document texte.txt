@@ -1,0 +1,12 @@
+Variable	Utilisation	Couleur
+Bleu principal	éléments principaux, navigation, boutons	#2563EB
+Bleu foncé	survol / éléments actifs	#1D4ED8
+Jaune	couleur secondaire	#F5C542
+Fond	arrière-plan général	#F5F7FA
+Blanc	cartes, modales, formulaires	#FFFFFF
+Texte principal	titres et textes importants	#1F2937
+Texte secondaire	descriptions, informations secondaires	#6B7280
+Bordure	séparateurs et contours	#E5E7EB
+Succès	statut positif	#16A34A
+Danger	suppression / erreur	#DC2626
+Avertissement	attention	#D97706
