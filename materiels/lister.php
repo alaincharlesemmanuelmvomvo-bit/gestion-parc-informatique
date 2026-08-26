@@ -162,11 +162,11 @@ ON m.id_type_materiel = t.id_type_materiel
             <span class="material-symbols-outlined">devices</span>
             <span>Matériels</span>
         </a>
-        <a href="#" class="sidebar-item">
+        <a href="../postes/lister.php" class="sidebar-item">
             <span class="material-symbols-outlined">computer</span>
             <span>Postes</span>
         </a>
-        <a href="#" class="sidebar-item">
+        <a href="../postes/lister.php" class="sidebar-item">
             <span class="material-symbols-outlined">domain</span>
             <span>Domaines</span>
         </a>
@@ -174,11 +174,11 @@ ON m.id_type_materiel = t.id_type_materiel
             <span class="material-symbols-outlined">assignment_ind</span>
             <span>Affectations</span>
         </a>
-        <a href="#" class="sidebar-item">
+        <a href="../livraisons/lister.php" class="sidebar-item">
             <span class="material-symbols-outlined">local_shipping</span>
             <span>Livraisons</span>
         </a>
-        <a class="sidebar-item" href="#">
+        <a class="sidebar-item" href="../sorties/lister.php">
             <span class="material-symbols-outlined">output</span>
             <span>Sorties</span>
         </a>
@@ -186,17 +186,17 @@ ON m.id_type_materiel = t.id_type_materiel
             <span class="material-symbols-outlined">build</span>
             <span>Interventions</span>
         </a>
-        <a href="#" class="sidebar-item">
+        <a href="../fournisseurs/lister.php" class="sidebar-item">
             <span class="material-symbols-outlined">business</span>
             <span>Fournisseurs</span>
         </a>
-        <a href="#" class="sidebar-item">
+        <a href="../entreprises/lister.php" class="sidebar-item">
             <span class="material-symbols-outlined">apartment</span>
             <span>Entreprises</span>
         </a>
     </nav>
     <div class="sidebar-footer">
-        <a href="#" class="sidebar-item">
+        <a href="../profil/lister.php" class="sidebar-item">
             <span class="material-symbols-outlined">person</span>
             <span>Mon profil</span>
         </a>
